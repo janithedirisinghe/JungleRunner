@@ -212,9 +212,11 @@ struct ProbeBrickPool_tC43640788A2B356F3F99A068D2CED6702E721693;
 struct ProbeGlobalIndirection_t2AB9BD4BE8E7DFF06B6C8DB4914AEF5BC7BFD2A4;
 struct ProbeReferenceVolume_t05ED7EF2BB9B58F26CE1629F0AA773D14100695F;
 struct ProbeSamplingDebugData_tFCEEB04792835D4AF13DAF72103A2B01D4AF9215;
+struct ProbeVolumeBakingResources_tB7164CC06114ADBBB2975AC18A780C4295DE0A73;
 struct ProbeVolumeBakingSet_tA7EB6642359D8D8E83C45603AFCE39D74B00FB71;
 struct ProbeVolumeBakingSetWeakReference_t2C93CCA1E66DE8EC5A9B4DBEC109A075E59CAC12;
 struct ProbeVolumeDebug_t295620780739F33AEAD1D1BB44C5252CE70D3DD8;
+struct ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391;
 struct ProbeVolumePerSceneData_t9CB5E88B02731EFB128F452EBF27BD02E4918909;
 struct ProbeVolumeSceneData_t29FD126D36ED1E093C2EBBFB3F248DD5E2A86D90;
 struct ProbeVolumeScratchBufferPool_t51450AD69BD510651301523B922D3B52E7019591;
@@ -223,6 +225,7 @@ struct ProbeVolumesOptions_t3C5700FBE2CE1FF8DC2029FB309950FDC0180389;
 struct ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE;
 struct RTHandle_t135537761C47BC929F032B3C8F4D55EA1111B07B;
 struct RTHandleSystem_tAE496B31B56A77B4896E34576C961C3CA073998F;
+struct RayTracingShader_t0CC904310653C677A0886882C057D5161E05580A;
 struct ReadCommand_t5DB46BD58D686FDDFBD8AB7600B9CF676DC7D97F;
 struct Recorder_t0A14385FB0F5829CAAC1E16F88B095769D648C90;
 struct RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E;
@@ -242,6 +245,7 @@ struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27;
 struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
 struct ScaleFunc_t423F661DAD5C7A18F509C8F1F62C9D6AEA9A9791;
 struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+struct Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692;
 struct SphericalHarmonicsL2Utils_tA927960133FD8E249B3CA2E90EE3AF39B22FDF42;
 struct String_t;
 struct TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69;
@@ -280,7 +284,6 @@ struct ScratchBufferPool_t6FF7F61A00EC10B9EE7A8204352534F629D09191;
 struct CompiledGraph_tC8C6B8E2DD962A7BBC9B48ED868E03BE278D0644;
 struct OnExecutionRegisteredDelegate_tCCD234646691F298602408925867AE91256D2226;
 struct OnGraphRegisteredDelegate_t7DEB75DB071EA0F49C47E2617D72D40EF3A8188C;
-struct U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A;
 struct HistoryContext_tF383F9B5036A9ED7CCBF17D9BC717BA6784250BD;
 struct PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705;
 struct RuntimeResources_t4A98E25321CEA3C6675C065965D69DF5E33167D5;
@@ -300,7 +303,6 @@ IL2CPP_EXTERN_C RuntimeClass* BoolParameter_tAA460C5A72ADBDDB4519BFF0BA040EC202E
 IL2CPP_EXTERN_C RuntimeClass* CellStreamingScratchBuffer_tCD37AA786EFC1E41957F4FA8A94AA22F674D2A45_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ClampedFloatParameter_tCD9F742962EAA50F658BC77595AB025D9EF8DEB8_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* ConstantBuffer_tB166ADD4FDA2C484CB3C1407D8129F97DF1BCC26_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t4CBFD9D350B7C71F1862D378DE57C0F3F3170D30_il2cpp_TypeInfo_var;
@@ -372,6 +374,7 @@ IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tC0CFE0E72EA6AE
 IL2CPP_EXTERN_C String_t* _stringLiteral01FD0DCFDFE62B6E37C9925FDB43CF1F03A0F522;
 IL2CPP_EXTERN_C String_t* _stringLiteral02AA5CF1C80B0DF618D084F879CD23859F1E374B;
 IL2CPP_EXTERN_C String_t* _stringLiteral03C1C105B9D39A9A19127E264667F4E730910AD4;
+IL2CPP_EXTERN_C String_t* _stringLiteral06AC1DD5536BDAA0FFB756E4D41AF44F6B3807D7;
 IL2CPP_EXTERN_C String_t* _stringLiteral08688DF616B40DA526B022601B2DF9879AD2ED57;
 IL2CPP_EXTERN_C String_t* _stringLiteral0A231E423B7BA53B9EBE3517C046275E7A0D4F8F;
 IL2CPP_EXTERN_C String_t* _stringLiteral0B2293D5FAE352E80F9874BBE25F56580456FF60;
@@ -475,8 +478,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralF781B464B6EEBE6123F7910C7741D04D0A200698
 IL2CPP_EXTERN_C String_t* _stringLiteralF973205DADF27F3EE8867C61570133E27D3CDC89;
 IL2CPP_EXTERN_C String_t* _stringLiteralFA2AF3C657E8CFA51F4969D5C814257C925AD3EF;
 IL2CPP_EXTERN_C const RuntimeMethod* Component_TryGetComponent_TisLight_t1E68479B7782AF2050FAA02A5DC612FD034F18F3_m35E5F023EFE6ACC6342424F0DA94033D5CCC2B60_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* ConstantBuffer_UpdateData_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m4E2D448B29B3FF45051681A7E88C165A5C100ADA_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m5F578EEEF17173D066E2B0B4573614D3A924518E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_GetEnumerator_mBD622136FA0089251FCDB7C8C53692A84706C11F_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m2A4E3E3161F298E492D3821400D75637661C9972_RuntimeMethod_var;
@@ -781,6 +782,24 @@ struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_co
 struct MemberInfo_t  : public RuntimeObject
 {
 };
+struct ProbeVolumeBakingResources_tB7164CC06114ADBBB2975AC18A780C4295DE0A73  : public RuntimeObject
+{
+	int32_t ___m_Version;
+	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___dilationShader;
+	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___subdivideSceneCS;
+	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___voxelizeSceneShader;
+	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___traceVirtualOffsetCS;
+	RayTracingShader_t0CC904310653C677A0886882C057D5161E05580A* ___traceVirtualOffsetRT;
+	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___skyOcclusionCS;
+	RayTracingShader_t0CC904310653C677A0886882C057D5161E05580A* ___skyOcclusionRT;
+	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___renderingLayerCS;
+	RayTracingShader_t0CC904310653C677A0886882C057D5161E05580A* ___renderingLayerRT;
+};
+struct ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391  : public RuntimeObject
+{
+	int32_t ___m_Version;
+	bool ___m_ProbeVolumeDisableStreamingAssets;
+};
 struct ProbeVolumePositioning_tBEC5927F169F6E7805360C3F21094A4DD2B4A86D  : public RuntimeObject
 {
 };
@@ -1051,9 +1070,6 @@ struct Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B
 			uint8_t ___a_forAlignmentOnly;
 		};
 	};
-};
-struct ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61  : public BaseCommandBuffer_tD67BB9B3F740537BD3F3A96FA17D06E6C3BFDC06
-{
 };
 struct CoreCameraValues_t5BD0108A962D53208E8523BA29AFFA9F9A295F1F 
 {
@@ -1919,10 +1935,6 @@ struct RenderTextureCreationFlags_t1C01993691E5BA956575134696509089FE852F50
 	int32_t ___value__;
 };
 struct RenderTextureMemoryless_tE3B7F3AE353C3E9ACF86076376EB862131D19A69 
-{
-	int32_t ___value__;
-};
-struct RenderTextureSubElement_t7FCDF6E745D03D1410D18929AF26E239F61A6D78 
 {
 	int32_t ___value__;
 };
@@ -3969,6 +3981,7 @@ IL2CPP_EXTERN_C void TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_mar
 IL2CPP_EXTERN_C void TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_marshal_com_back(const TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_marshaled_com& marshaled, TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388& unmarshaled);
 IL2CPP_EXTERN_C void TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_marshal_com_cleanup(TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_marshaled_com& marshaled);
 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3_gshared (RuntimeObject* ___0_settings, bool* ___1_currentPropertyValue, bool ___2_newValue, String_t* ___3_propertyName, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mA3CAE026C6FDA015D80EE4AEF8D33C7A41BE66E0_gshared (List_1_tD554524C4D3CE5612DAE24A61267C5A8170B530A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m0CA593E7181B08A1CA04B222F7C281F9C4A84C0C_gshared (Dictionary_2_t4CBFD9D350B7C71F1862D378DE57C0F3F3170D30* __this, const RuntimeMethod* method) ;
@@ -4008,7 +4021,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D250721629385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyValuePair_2_Deconstruct_mB18FAD6C9C0AF522A46DDBEA9E51009193988FF8_gshared (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, RuntimeObject** ___0_key, RuntimeObject** ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mCD4950A75FFADD54AF354D48C6C0DB0B5A22A5F4_gshared (Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObservableList_1_Add_mAC0B855838349364FD856F3E112E0C2529C4FCF7_gshared (ObservableList_1_tE27AD108B4CB5CCFF6DDF2DFB5953AB0C97F731C* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3_gshared (RuntimeObject* ___0_settings, bool* ___1_currentPropertyValue, bool ___2_newValue, String_t* ___3_propertyName, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hash128_Append_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m2FA2E81DBFDFD6BA98B6DB943E491730A83BCB42_gshared (Hash128_t93367F504B687578F893CDBCD13FB95AC8A87A40* __this, bool* ___0_val, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hash128_Append_TisVector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A_m54A44313031EA1A81188657F979EA8839AAC5882_gshared (Hash128_t93367F504B687578F893CDBCD13FB95AC8A87A40* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___0_val, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GraphicsSettings_GetRenderPipelineSettings_TisRuntimeObject_mE2EF737215ED168685806935CE4460AB2D8E2BCE_gshared (const RuntimeMethod* method) ;
@@ -4016,11 +4028,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilingSampler_t420D4672EDB44E0EF980B31ADFD
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* RenderGraph_AddComputePass_TisRuntimeObject_m4752327B4ECA159DB714AEB805DE3C0AEDA53359_gshared (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* __this, String_t* ___0_passName, RuntimeObject** ___1_passData, ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE* ___2_sampler, String_t* ___3_file, int32_t ___4_line, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRenderFunc_2__ctor_mDC58545FDE0ACE8DDA93E3C3AF0D636A40E65081_gshared (BaseRenderFunc_2_tCEF4A4193D64B47BA9BDF45CF9B801DEB82FED1C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisRuntimeObject_m4A49E1AE2B3C4BE4E8ABC90A0DDF437C4A5FE544_gshared (RuntimeObject* ___0_settings, RuntimeObject** ___1_currentPropertyValue, RuntimeObject* ___2_newValue, String_t* ___3_propertyName, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstantBuffer_UpdateData_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m4E2D448B29B3FF45051681A7E88C165A5C100ADA_gshared (CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* ___0_cmd, StpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754* ___1_data, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_gshared (ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___0_cs, int32_t ___1_shaderId, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8_gshared (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) ;
 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+inline void RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3 (RuntimeObject* ___0_settings, bool* ___1_currentPropertyValue, bool ___2_newValue, String_t* ___3_propertyName, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, bool*, bool, String_t*, const RuntimeMethod*))RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3_gshared)(___0_settings, ___1_currentPropertyValue, ___2_newValue, ___3_propertyName, method);
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProbeVolumePerSceneData_QueueSceneRemoval_m4B9F5C8A3AB4E01FD4464BECDDD686076174ACF0 (ProbeVolumePerSceneData_t9CB5E88B02731EFB128F452EBF27BD02E4918909* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProbeReferenceVolume_t05ED7EF2BB9B58F26CE1629F0AA773D14100695F* ProbeReferenceVolume_get_instance_m7EAD257CFABE08C6549F8E34930FDB400DECC71C_inline (const RuntimeMethod* method) ;
@@ -4053,7 +4068,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProbeVolumeSceneData_SetParentObject_m2DFFDD95B95E5ABE219037436C0E6E5DD956B7A9_inline (ProbeVolumeSceneData_t29FD126D36ED1E093C2EBBFB3F248DD5E2A86D90* __this, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_parent, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ProbeVolumeScratchBufferPool_get_chunkSize_mD944EDD346450959131F6DDBB75F60AFDDEA3BD8_inline (ProbeVolumeScratchBufferPool_t51450AD69BD510651301523B922D3B52E7019591* __this, const RuntimeMethod* method) ;
 inline void List_1__ctor_m5D91488897FAFB82A9A72031E75513A1BEBD7555 (List_1_t7F232F1A9BEB8F680791D41CE882CD3E816CD190* __this, const RuntimeMethod* method)
@@ -4526,10 +4540,6 @@ inline bool Enumerator_MoveNext_m2AC0840C6A588635BC981564D3E7007F6081E16D (Enume
 	return ((  bool (*) (Enumerator_tAE0B4AC952F4C164D4939B03F4EB88021277992C*, const RuntimeMethod*))Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared)(__this, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBox__ctor_mF48843A6B29FCC39637EF3421D0C8789A2E40D52 (MessageBox_tF18729816BE7D624001E2C5172474709BD9B54C5* __this, const RuntimeMethod* method) ;
-inline void RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3 (RuntimeObject* ___0_settings, bool* ___1_currentPropertyValue, bool ___2_newValue, String_t* ___3_propertyName, const RuntimeMethod* method)
-{
-	((  void (*) (RuntimeObject*, bool*, bool, String_t*, const RuntimeMethod*))RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3_gshared)(___0_settings, ___1_currentPropertyValue, ___2_newValue, ___3_propertyName, method);
-}
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t9197976D9CD257810C9C417B3050A6C49D652F8D* RenderPipelineGraphicsSettingsCollection_get_settingsList_m3556650DEDCDCDD9929049D16180E805315EE32D_inline (RenderPipelineGraphicsSettingsCollection_t86FB863F5A364E13792215DCA551DC81D8905162* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineGraphicsSettingsCollection__ctor_mC9184045820258B55815FAC2283DD1D2FEB867C7 (RenderPipelineGraphicsSettingsCollection_t86FB863F5A364E13792215DCA551DC81D8905162* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SystemInfo_get_supportsComputeShaders_m4A029D2F8FB9343E65E6F1C6F1C79DA41911F13A (const RuntimeMethod* method) ;
@@ -4625,18 +4635,6 @@ inline void RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisComput
 {
 	((  void (*) (RuntimeObject*, ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8**, ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8*, String_t*, const RuntimeMethod*))RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisRuntimeObject_m4A49E1AE2B3C4BE4E8ABC90A0DDF437C4A5FE544_gshared)(___0_settings, ___1_currentPropertyValue, ___2_newValue, ___3_propertyName, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m2CAD09BFCA449599754C761878C0D946398D7A9E (U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A* __this, const RuntimeMethod* method) ;
-inline void ConstantBuffer_UpdateData_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m4E2D448B29B3FF45051681A7E88C165A5C100ADA (CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* ___0_cmd, StpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754* ___1_data, const RuntimeMethod* method)
-{
-	((  void (*) (CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7*, StpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754*, const RuntimeMethod*))ConstantBuffer_UpdateData_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m4E2D448B29B3FF45051681A7E88C165A5C100ADA_gshared)(___0_cmd, ___1_data, method);
-}
-inline void ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12 (ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___0_cs, int32_t ___1_shaderId, const RuntimeMethod* method)
-{
-	((  void (*) (ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8*, int32_t, const RuntimeMethod*))ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_gshared)(___0_cs, ___1_shaderId, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044 (ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* __this, ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___0_computeShader, int32_t ___1_kernelIndex, int32_t ___2_nameID, TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ___3_rt, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeCommandBuffer_SetComputeTextureParam_m84BE14FD7F05FFCA78D80A54CC1A3E670D04D01F (ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* __this, ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___0_computeShader, int32_t ___1_kernelIndex, int32_t ___2_nameID, TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ___3_rt, int32_t ___4_mipLevel, int32_t ___5_element, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeCommandBuffer_DispatchCompute_m8C32F8EB60C2EE3C511CB915C4DA7591A2D4BAE7 (ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* __this, ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___0_computeShader, int32_t ___1_kernelIndex, int32_t ___2_threadGroupsX, int32_t ___3_threadGroupsY, int32_t ___4_threadGroupsZ, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Single_GetHashCode_mC3F1E099D1CF165C2D71FBCC5EF6A6792F9021D2 (float* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_Normalize_m52526AC1D25ED668DF8A5DE540769FA7D5671FC7 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___0_value, const RuntimeMethod* method) ;
@@ -4655,6 +4653,87 @@ inline void List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8 (List
 {
 	((  void (*) (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*, int32_t, const RuntimeMethod*))List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8_gshared)(__this, ___0_item, method);
 }
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 27123
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ProbeVolumeBakingResources_get_version_m0894A46575A310CA348D643C227791B0A5EFCDA2 (ProbeVolumeBakingResources_tB7164CC06114ADBBB2975AC18A780C4295DE0A73* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:57>
+		int32_t L_0 = __this->___m_Version;
+		return L_0;
+	}
+}
+// Method Definition Index: 27124
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProbeVolumeBakingResources__ctor_m3E75AAD72FEB3D10C041E1108867A34283438134 (ProbeVolumeBakingResources_tB7164CC06114ADBBB2975AC18A780C4295DE0A73* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:55>
+		__this->___m_Version = 1;
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 27125
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ProbeVolumeGlobalSettings_get_version_mD28ADD272D45C2581C93832374772EA2E0E20EF6 (ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:93>
+		int32_t L_0 = __this->___m_Version;
+		return L_0;
+	}
+}
+// Method Definition Index: 27126
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ProbeVolumeGlobalSettings_get_probeVolumeDisableStreamingAssets_m2419DEF5EF451F264A2448F51EB986BF21074B8A (ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:97>
+		bool L_0 = __this->___m_ProbeVolumeDisableStreamingAssets;
+		return L_0;
+	}
+}
+// Method Definition Index: 27127
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProbeVolumeGlobalSettings_set_probeVolumeDisableStreamingAssets_mE9C81D9427097C47A92ED35813E8DF557A8DE6F3 (ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral06AC1DD5536BDAA0FFB756E4D41AF44F6B3807D7);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:98>
+		bool* L_0 = (bool*)(&__this->___m_ProbeVolumeDisableStreamingAssets);
+		bool L_1 = ___0_value;
+		RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3(__this, L_0, L_1, _stringLiteral06AC1DD5536BDAA0FFB756E4D41AF44F6B3807D7, RenderPipelineGraphicsSettingsExtensions_SetValueAndNotify_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mA4AF9CB52E8EACE7972AB1BC8B3051B607402DB3_RuntimeMethod_var);
+		return;
+	}
+}
+// Method Definition Index: 27128
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProbeVolumeGlobalSettings__ctor_m84AC72322D9968A6A7D116395692290548EA1BD6 (ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:89>
+		__this->___m_Version = 1;
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -21419,796 +21498,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeResources__ctor_mB2A79E2B0BAC08B3
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 27350
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetupData__ctor_m960E3D55701B26A430B7D5BC1497F82F35E54128 (SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* __this, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 27351
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PreTaaData__ctor_m36440A1A637797A175374FAB70EEAAD78FD92F16 (PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* __this, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 27352
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaaData__ctor_mE2136199800A8EB3C8931959F28B98047F81CFF6 (TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* __this, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 27353
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m15A3CC264C68E163BF8DE96E015881A1FAF02843 (const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A* L_0 = (U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A*)il2cpp_codegen_object_new(U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A_il2cpp_TypeInfo_var);
-		U3CU3Ec__ctor_m2CAD09BFCA449599754C761878C0D946398D7A9E(L_0, NULL);
-		((U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A_il2cpp_TypeInfo_var))->___U3CU3E9 = L_0;
-		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A_il2cpp_TypeInfo_var))->___U3CU3E9), (void*)L_0);
-		return;
-	}
-}
-// Method Definition Index: 27354
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m2CAD09BFCA449599754C761878C0D946398D7A9E (U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A* __this, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		return;
-	}
-}
-// Method Definition Index: 27355
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CExecuteU3Eb__38_0_m38766831772A2CBEDB9C5748B7D8B003942EF4F0 (U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A* __this, SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* ___0_data, ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* ___1_ctx, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstantBuffer_UpdateData_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m4E2D448B29B3FF45051681A7E88C165A5C100ADA_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstantBuffer_tB166ADD4FDA2C484CB3C1407D8129F97DF1BCC26_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1177>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_0 = ___1_ctx;
-		NullCheck(L_0);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_1 = L_0->___cmd;
-		NullCheck(L_1);
-		CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* L_2 = ((BaseCommandBuffer_tD67BB9B3F740537BD3F3A96FA17D06E6C3BFDC06*)L_1)->___m_WrappedCommandBuffer;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_3 = ___0_data;
-		NullCheck(L_3);
-		StpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754* L_4 = (StpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754*)(&L_3->___constantBufferData);
-		il2cpp_codegen_runtime_class_init_inline(ConstantBuffer_tB166ADD4FDA2C484CB3C1407D8129F97DF1BCC26_il2cpp_TypeInfo_var);
-		ConstantBuffer_UpdateData_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m4E2D448B29B3FF45051681A7E88C165A5C100ADA(L_2, L_4, ConstantBuffer_UpdateData_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m4E2D448B29B3FF45051681A7E88C165A5C100ADA_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1179>
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_5 = ___0_data;
-		NullCheck(L_5);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_6 = L_5->___cs;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_7 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpConstantBufferData;
-		ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12(L_6, L_7, ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1181>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_8 = ___1_ctx;
-		NullCheck(L_8);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_9 = L_8->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_10 = ___0_data;
-		NullCheck(L_10);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_11 = L_10->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_12 = ___0_data;
-		NullCheck(L_12);
-		int32_t L_13 = L_12->___kernelIndex;
-		int32_t L_14 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpBlueNoiseIn;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_15 = ___0_data;
-		NullCheck(L_15);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_16 = L_15->___noiseTexture;
-		NullCheck(L_9);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_9, L_11, L_13, L_14, L_16, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1183>
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_17 = ___0_data;
-		NullCheck(L_17);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388* L_18 = (TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388*)(&L_17->___debugView);
-		il2cpp_codegen_runtime_class_init_inline(TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_il2cpp_TypeInfo_var);
-		bool L_19;
-		L_19 = TextureHandle_IsValid_mECFF64B8BAC6402F0D37B67BB79FFB3AB3C7F3C2_inline(L_18, NULL);
-		if (!L_19)
-		{
-			goto IL_0077;
-		}
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1184>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_20 = ___1_ctx;
-		NullCheck(L_20);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_21 = L_20->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_22 = ___0_data;
-		NullCheck(L_22);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_23 = L_22->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_24 = ___0_data;
-		NullCheck(L_24);
-		int32_t L_25 = L_24->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_26 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpDebugOut;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_27 = ___0_data;
-		NullCheck(L_27);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_28 = L_27->___debugView;
-		NullCheck(L_21);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_21, L_23, L_25, L_26, L_28, NULL);
-	}
-
-IL_0077:
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1186>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_29 = ___1_ctx;
-		NullCheck(L_29);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_30 = L_29->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_31 = ___0_data;
-		NullCheck(L_31);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_32 = L_31->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_33 = ___0_data;
-		NullCheck(L_33);
-		int32_t L_34 = L_33->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_35 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpInputColor;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_36 = ___0_data;
-		NullCheck(L_36);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_37 = L_36->___inputColor;
-		NullCheck(L_30);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_30, L_32, L_34, L_35, L_37, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1187>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_38 = ___1_ctx;
-		NullCheck(L_38);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_39 = L_38->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_40 = ___0_data;
-		NullCheck(L_40);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_41 = L_40->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_42 = ___0_data;
-		NullCheck(L_42);
-		int32_t L_43 = L_42->___kernelIndex;
-		int32_t L_44 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpInputDepth;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_45 = ___0_data;
-		NullCheck(L_45);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_46 = L_45->___inputDepth;
-		NullCheck(L_39);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_39, L_41, L_43, L_44, L_46, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1188>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_47 = ___1_ctx;
-		NullCheck(L_47);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_48 = L_47->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_49 = ___0_data;
-		NullCheck(L_49);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_50 = L_49->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_51 = ___0_data;
-		NullCheck(L_51);
-		int32_t L_52 = L_51->___kernelIndex;
-		int32_t L_53 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpInputMotion;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_54 = ___0_data;
-		NullCheck(L_54);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_55 = L_54->___inputMotion;
-		NullCheck(L_48);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_48, L_50, L_52, L_53, L_55, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1190>
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_56 = ___0_data;
-		NullCheck(L_56);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388* L_57 = (TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388*)(&L_56->___inputStencil);
-		il2cpp_codegen_runtime_class_init_inline(TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_il2cpp_TypeInfo_var);
-		bool L_58;
-		L_58 = TextureHandle_IsValid_mECFF64B8BAC6402F0D37B67BB79FFB3AB3C7F3C2_inline(L_57, NULL);
-		if (!L_58)
-		{
-			goto IL_010e;
-		}
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1191>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_59 = ___1_ctx;
-		NullCheck(L_59);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_60 = L_59->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_61 = ___0_data;
-		NullCheck(L_61);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_62 = L_61->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_63 = ___0_data;
-		NullCheck(L_63);
-		int32_t L_64 = L_63->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_65 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpInputStencil;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_66 = ___0_data;
-		NullCheck(L_66);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_67 = L_66->___inputStencil;
-		NullCheck(L_60);
-		ComputeCommandBuffer_SetComputeTextureParam_m84BE14FD7F05FFCA78D80A54CC1A3E670D04D01F(L_60, L_62, L_64, L_65, L_67, 0, 2, NULL);
-	}
-
-IL_010e:
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1193>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_68 = ___1_ctx;
-		NullCheck(L_68);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_69 = L_68->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_70 = ___0_data;
-		NullCheck(L_70);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_71 = L_70->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_72 = ___0_data;
-		NullCheck(L_72);
-		int32_t L_73 = L_72->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_74 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpIntermediateColor;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_75 = ___0_data;
-		NullCheck(L_75);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_76 = L_75->___intermediateColor;
-		NullCheck(L_69);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_69, L_71, L_73, L_74, L_76, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1194>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_77 = ___1_ctx;
-		NullCheck(L_77);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_78 = L_77->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_79 = ___0_data;
-		NullCheck(L_79);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_80 = L_79->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_81 = ___0_data;
-		NullCheck(L_81);
-		int32_t L_82 = L_81->___kernelIndex;
-		int32_t L_83 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpIntermediateConvergence;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_84 = ___0_data;
-		NullCheck(L_84);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_85 = L_84->___intermediateConvergence;
-		NullCheck(L_78);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_78, L_80, L_82, L_83, L_85, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1196>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_86 = ___1_ctx;
-		NullCheck(L_86);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_87 = L_86->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_88 = ___0_data;
-		NullCheck(L_88);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_89 = L_88->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_90 = ___0_data;
-		NullCheck(L_90);
-		int32_t L_91 = L_90->___kernelIndex;
-		int32_t L_92 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpPriorDepthMotion;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_93 = ___0_data;
-		NullCheck(L_93);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_94 = L_93->___priorDepthMotion;
-		NullCheck(L_87);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_87, L_89, L_91, L_92, L_94, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1197>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_95 = ___1_ctx;
-		NullCheck(L_95);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_96 = L_95->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_97 = ___0_data;
-		NullCheck(L_97);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_98 = L_97->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_99 = ___0_data;
-		NullCheck(L_99);
-		int32_t L_100 = L_99->___kernelIndex;
-		int32_t L_101 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpDepthMotion;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_102 = ___0_data;
-		NullCheck(L_102);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_103 = L_102->___depthMotion;
-		NullCheck(L_96);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_96, L_98, L_100, L_101, L_103, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1198>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_104 = ___1_ctx;
-		NullCheck(L_104);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_105 = L_104->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_106 = ___0_data;
-		NullCheck(L_106);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_107 = L_106->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_108 = ___0_data;
-		NullCheck(L_108);
-		int32_t L_109 = L_108->___kernelIndex;
-		int32_t L_110 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpPriorLuma;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_111 = ___0_data;
-		NullCheck(L_111);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_112 = L_111->___priorLuma;
-		NullCheck(L_105);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_105, L_107, L_109, L_110, L_112, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1199>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_113 = ___1_ctx;
-		NullCheck(L_113);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_114 = L_113->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_115 = ___0_data;
-		NullCheck(L_115);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_116 = L_115->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_117 = ___0_data;
-		NullCheck(L_117);
-		int32_t L_118 = L_117->___kernelIndex;
-		int32_t L_119 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpLuma;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_120 = ___0_data;
-		NullCheck(L_120);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_121 = L_120->___luma;
-		NullCheck(L_114);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_114, L_116, L_118, L_119, L_121, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1201>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_122 = ___1_ctx;
-		NullCheck(L_122);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_123 = L_122->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_124 = ___0_data;
-		NullCheck(L_124);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_125 = L_124->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_126 = ___0_data;
-		NullCheck(L_126);
-		int32_t L_127 = L_126->___kernelIndex;
-		int32_t L_128 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpPriorFeedback;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_129 = ___0_data;
-		NullCheck(L_129);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_130 = L_129->___priorFeedback;
-		NullCheck(L_123);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_123, L_125, L_127, L_128, L_130, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1202>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_131 = ___1_ctx;
-		NullCheck(L_131);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_132 = L_131->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_133 = ___0_data;
-		NullCheck(L_133);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_134 = L_133->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_135 = ___0_data;
-		NullCheck(L_135);
-		int32_t L_136 = L_135->___kernelIndex;
-		int32_t L_137 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpPriorConvergence;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_138 = ___0_data;
-		NullCheck(L_138);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_139 = L_138->___priorConvergence;
-		NullCheck(L_132);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_132, L_134, L_136, L_137, L_139, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1204>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_140 = ___1_ctx;
-		NullCheck(L_140);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_141 = L_140->___cmd;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_142 = ___0_data;
-		NullCheck(L_142);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_143 = L_142->___cs;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_144 = ___0_data;
-		NullCheck(L_144);
-		int32_t L_145 = L_144->___kernelIndex;
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_146 = ___0_data;
-		NullCheck(L_146);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_147 = (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)(&L_146->___dispatchSize);
-		int32_t L_148;
-		L_148 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline(L_147, NULL);
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_149 = ___0_data;
-		NullCheck(L_149);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_150 = (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)(&L_149->___dispatchSize);
-		int32_t L_151;
-		L_151 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline(L_150, NULL);
-		SetupData_t542D1CFCD5C180B4DEC1474496C3026F6A86D15A* L_152 = ___0_data;
-		NullCheck(L_152);
-		int32_t L_153 = L_152->___viewCount;
-		NullCheck(L_141);
-		ComputeCommandBuffer_DispatchCompute_m8C32F8EB60C2EE3C511CB915C4DA7591A2D4BAE7(L_141, L_143, L_145, L_148, L_151, L_153, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1205>
-		return;
-	}
-}
-// Method Definition Index: 27356
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CExecuteU3Eb__38_1_m6554C18321B5D83B463725F809DDA314229AE167 (U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A* __this, PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* ___0_data, ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* ___1_ctx, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstantBuffer_tB166ADD4FDA2C484CB3C1407D8129F97DF1BCC26_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1253>
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_0 = ___0_data;
-		NullCheck(L_0);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_1 = L_0->___cs;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_2 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpConstantBufferData;
-		il2cpp_codegen_runtime_class_init_inline(ConstantBuffer_tB166ADD4FDA2C484CB3C1407D8129F97DF1BCC26_il2cpp_TypeInfo_var);
-		ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12(L_1, L_2, ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1255>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_3 = ___1_ctx;
-		NullCheck(L_3);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_4 = L_3->___cmd;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_5 = ___0_data;
-		NullCheck(L_5);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_6 = L_5->___cs;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_7 = ___0_data;
-		NullCheck(L_7);
-		int32_t L_8 = L_7->___kernelIndex;
-		int32_t L_9 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpBlueNoiseIn;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_10 = ___0_data;
-		NullCheck(L_10);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_11 = L_10->___noiseTexture;
-		NullCheck(L_4);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_4, L_6, L_8, L_9, L_11, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1257>
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_12 = ___0_data;
-		NullCheck(L_12);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388* L_13 = (TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388*)(&L_12->___debugView);
-		il2cpp_codegen_runtime_class_init_inline(TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_il2cpp_TypeInfo_var);
-		bool L_14;
-		L_14 = TextureHandle_IsValid_mECFF64B8BAC6402F0D37B67BB79FFB3AB3C7F3C2_inline(L_13, NULL);
-		if (!L_14)
-		{
-			goto IL_0061;
-		}
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1258>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_15 = ___1_ctx;
-		NullCheck(L_15);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_16 = L_15->___cmd;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_17 = ___0_data;
-		NullCheck(L_17);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_18 = L_17->___cs;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_19 = ___0_data;
-		NullCheck(L_19);
-		int32_t L_20 = L_19->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_21 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpDebugOut;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_22 = ___0_data;
-		NullCheck(L_22);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_23 = L_22->___debugView;
-		NullCheck(L_16);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_16, L_18, L_20, L_21, L_23, NULL);
-	}
-
-IL_0061:
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1260>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_24 = ___1_ctx;
-		NullCheck(L_24);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_25 = L_24->___cmd;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_26 = ___0_data;
-		NullCheck(L_26);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_27 = L_26->___cs;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_28 = ___0_data;
-		NullCheck(L_28);
-		int32_t L_29 = L_28->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_30 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpIntermediateConvergence;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_31 = ___0_data;
-		NullCheck(L_31);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_32 = L_31->___intermediateConvergence;
-		NullCheck(L_25);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_25, L_27, L_29, L_30, L_32, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1262>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_33 = ___1_ctx;
-		NullCheck(L_33);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_34 = L_33->___cmd;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_35 = ___0_data;
-		NullCheck(L_35);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_36 = L_35->___cs;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_37 = ___0_data;
-		NullCheck(L_37);
-		int32_t L_38 = L_37->___kernelIndex;
-		int32_t L_39 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpIntermediateWeights;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_40 = ___0_data;
-		NullCheck(L_40);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_41 = L_40->___intermediateWeights;
-		NullCheck(L_34);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_34, L_36, L_38, L_39, L_41, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1264>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_42 = ___1_ctx;
-		NullCheck(L_42);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_43 = L_42->___cmd;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_44 = ___0_data;
-		NullCheck(L_44);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_45 = L_44->___cs;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_46 = ___0_data;
-		NullCheck(L_46);
-		int32_t L_47 = L_46->___kernelIndex;
-		int32_t L_48 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpLuma;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_49 = ___0_data;
-		NullCheck(L_49);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_50 = L_49->___luma;
-		NullCheck(L_43);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_43, L_45, L_47, L_48, L_50, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1265>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_51 = ___1_ctx;
-		NullCheck(L_51);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_52 = L_51->___cmd;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_53 = ___0_data;
-		NullCheck(L_53);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_54 = L_53->___cs;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_55 = ___0_data;
-		NullCheck(L_55);
-		int32_t L_56 = L_55->___kernelIndex;
-		int32_t L_57 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpConvergence;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_58 = ___0_data;
-		NullCheck(L_58);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_59 = L_58->___convergence;
-		NullCheck(L_52);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_52, L_54, L_56, L_57, L_59, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1267>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_60 = ___1_ctx;
-		NullCheck(L_60);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_61 = L_60->___cmd;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_62 = ___0_data;
-		NullCheck(L_62);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_63 = L_62->___cs;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_64 = ___0_data;
-		NullCheck(L_64);
-		int32_t L_65 = L_64->___kernelIndex;
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_66 = ___0_data;
-		NullCheck(L_66);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_67 = (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)(&L_66->___dispatchSize);
-		int32_t L_68;
-		L_68 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline(L_67, NULL);
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_69 = ___0_data;
-		NullCheck(L_69);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_70 = (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)(&L_69->___dispatchSize);
-		int32_t L_71;
-		L_71 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline(L_70, NULL);
-		PreTaaData_tBACCC69E401C9FB8E6237F56FF9F3210976D3705* L_72 = ___0_data;
-		NullCheck(L_72);
-		int32_t L_73 = L_72->___viewCount;
-		NullCheck(L_61);
-		ComputeCommandBuffer_DispatchCompute_m8C32F8EB60C2EE3C511CB915C4DA7591A2D4BAE7(L_61, L_63, L_65, L_68, L_71, L_73, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1268>
-		return;
-	}
-}
-// Method Definition Index: 27357
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CExecuteU3Eb__38_2_m1033ECF773B1B37243430FB62991C5BCACF44834 (U3CU3Ec_t86454EB02CCFEC1680E9514FFCBE7FAA0932780A* __this, TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* ___0_data, ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* ___1_ctx, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstantBuffer_tB166ADD4FDA2C484CB3C1407D8129F97DF1BCC26_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1315>
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_0 = ___0_data;
-		NullCheck(L_0);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_1 = L_0->___cs;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_2 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpConstantBufferData;
-		il2cpp_codegen_runtime_class_init_inline(ConstantBuffer_tB166ADD4FDA2C484CB3C1407D8129F97DF1BCC26_il2cpp_TypeInfo_var);
-		ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12(L_1, L_2, ConstantBuffer_Set_TisStpConstantBufferData_t12C7727CEDC1B8B7ECA73862CD7BB3F5D32B2754_m6B9BF2C306BD3E8F56073DDCE5DA0B8E58985E12_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1317>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_3 = ___1_ctx;
-		NullCheck(L_3);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_4 = L_3->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_5 = ___0_data;
-		NullCheck(L_5);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_6 = L_5->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_7 = ___0_data;
-		NullCheck(L_7);
-		int32_t L_8 = L_7->___kernelIndex;
-		int32_t L_9 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpBlueNoiseIn;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_10 = ___0_data;
-		NullCheck(L_10);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_11 = L_10->___noiseTexture;
-		NullCheck(L_4);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_4, L_6, L_8, L_9, L_11, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1319>
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_12 = ___0_data;
-		NullCheck(L_12);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388* L_13 = (TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388*)(&L_12->___debugView);
-		il2cpp_codegen_runtime_class_init_inline(TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_il2cpp_TypeInfo_var);
-		bool L_14;
-		L_14 = TextureHandle_IsValid_mECFF64B8BAC6402F0D37B67BB79FFB3AB3C7F3C2_inline(L_13, NULL);
-		if (!L_14)
-		{
-			goto IL_0061;
-		}
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1320>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_15 = ___1_ctx;
-		NullCheck(L_15);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_16 = L_15->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_17 = ___0_data;
-		NullCheck(L_17);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_18 = L_17->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_19 = ___0_data;
-		NullCheck(L_19);
-		int32_t L_20 = L_19->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_21 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpDebugOut;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_22 = ___0_data;
-		NullCheck(L_22);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_23 = L_22->___debugView;
-		NullCheck(L_16);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_16, L_18, L_20, L_21, L_23, NULL);
-	}
-
-IL_0061:
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1322>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_24 = ___1_ctx;
-		NullCheck(L_24);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_25 = L_24->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_26 = ___0_data;
-		NullCheck(L_26);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_27 = L_26->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_28 = ___0_data;
-		NullCheck(L_28);
-		int32_t L_29 = L_28->___kernelIndex;
-		il2cpp_codegen_runtime_class_init_inline(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var);
-		int32_t L_30 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpIntermediateColor;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_31 = ___0_data;
-		NullCheck(L_31);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_32 = L_31->___intermediateColor;
-		NullCheck(L_25);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_25, L_27, L_29, L_30, L_32, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1323>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_33 = ___1_ctx;
-		NullCheck(L_33);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_34 = L_33->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_35 = ___0_data;
-		NullCheck(L_35);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_36 = L_35->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_37 = ___0_data;
-		NullCheck(L_37);
-		int32_t L_38 = L_37->___kernelIndex;
-		int32_t L_39 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpIntermediateWeights;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_40 = ___0_data;
-		NullCheck(L_40);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_41 = L_40->___intermediateWeights;
-		NullCheck(L_34);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_34, L_36, L_38, L_39, L_41, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1325>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_42 = ___1_ctx;
-		NullCheck(L_42);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_43 = L_42->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_44 = ___0_data;
-		NullCheck(L_44);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_45 = L_44->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_46 = ___0_data;
-		NullCheck(L_46);
-		int32_t L_47 = L_46->___kernelIndex;
-		int32_t L_48 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpPriorFeedback;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_49 = ___0_data;
-		NullCheck(L_49);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_50 = L_49->___priorFeedback;
-		NullCheck(L_43);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_43, L_45, L_47, L_48, L_50, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1326>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_51 = ___1_ctx;
-		NullCheck(L_51);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_52 = L_51->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_53 = ___0_data;
-		NullCheck(L_53);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_54 = L_53->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_55 = ___0_data;
-		NullCheck(L_55);
-		int32_t L_56 = L_55->___kernelIndex;
-		int32_t L_57 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpDepthMotion;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_58 = ___0_data;
-		NullCheck(L_58);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_59 = L_58->___depthMotion;
-		NullCheck(L_52);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_52, L_54, L_56, L_57, L_59, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1327>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_60 = ___1_ctx;
-		NullCheck(L_60);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_61 = L_60->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_62 = ___0_data;
-		NullCheck(L_62);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_63 = L_62->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_64 = ___0_data;
-		NullCheck(L_64);
-		int32_t L_65 = L_64->___kernelIndex;
-		int32_t L_66 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpConvergence;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_67 = ___0_data;
-		NullCheck(L_67);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_68 = L_67->___convergence;
-		NullCheck(L_61);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_61, L_63, L_65, L_66, L_68, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1329>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_69 = ___1_ctx;
-		NullCheck(L_69);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_70 = L_69->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_71 = ___0_data;
-		NullCheck(L_71);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_72 = L_71->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_73 = ___0_data;
-		NullCheck(L_73);
-		int32_t L_74 = L_73->___kernelIndex;
-		int32_t L_75 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpFeedback;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_76 = ___0_data;
-		NullCheck(L_76);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_77 = L_76->___feedback;
-		NullCheck(L_70);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_70, L_72, L_74, L_75, L_77, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1330>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_78 = ___1_ctx;
-		NullCheck(L_78);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_79 = L_78->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_80 = ___0_data;
-		NullCheck(L_80);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_81 = L_80->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_82 = ___0_data;
-		NullCheck(L_82);
-		int32_t L_83 = L_82->___kernelIndex;
-		int32_t L_84 = ((ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_StaticFields*)il2cpp_codegen_static_fields_for(ShaderResources_t1EC6CF59B75BD809D7951BC6D8C401539E36DF29_il2cpp_TypeInfo_var))->____StpOutput;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_85 = ___0_data;
-		NullCheck(L_85);
-		TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_86 = L_85->___output;
-		NullCheck(L_79);
-		ComputeCommandBuffer_SetComputeTextureParam_m93FDD4D7D66101D6FED554BEBC0ECB5587578044(L_79, L_81, L_83, L_84, L_86, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1332>
-		ComputeGraphContext_t4C18687C77814418D826A1B68C0D02781A9DFC7F* L_87 = ___1_ctx;
-		NullCheck(L_87);
-		ComputeCommandBuffer_tA6FA5F68FE745317C94802C6A828FC21AC0ADF61* L_88 = L_87->___cmd;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_89 = ___0_data;
-		NullCheck(L_89);
-		ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* L_90 = L_89->___cs;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_91 = ___0_data;
-		NullCheck(L_91);
-		int32_t L_92 = L_91->___kernelIndex;
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_93 = ___0_data;
-		NullCheck(L_93);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_94 = (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)(&L_93->___dispatchSize);
-		int32_t L_95;
-		L_95 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline(L_94, NULL);
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_96 = ___0_data;
-		NullCheck(L_96);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_97 = (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)(&L_96->___dispatchSize);
-		int32_t L_98;
-		L_98 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline(L_97, NULL);
-		TaaData_t73F516DD076BE845555385AD402FA845DDA0E7E5* L_99 = ___0_data;
-		NullCheck(L_99);
-		int32_t L_100 = L_99->___viewCount;
-		NullCheck(L_88);
-		ComputeCommandBuffer_DispatchCompute_m8C32F8EB60C2EE3C511CB915C4DA7591A2D4BAE7(L_88, L_90, L_92, L_95, L_98, L_100, NULL);
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@2e28fe32b230/Runtime/STP/STP.cs:1333>
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
 // Method Definition Index: 26768
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProbeReferenceVolume_t05ED7EF2BB9B58F26CE1629F0AA773D14100695F* ProbeReferenceVolume_get_instance_m7EAD257CFABE08C6549F8E34930FDB400DECC71C_inline (const RuntimeMethod* method) 
 {
@@ -22225,7 +21514,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProbeReferenceVolume_t05ED7EF2BB9
 		return L_0;
 	}
 }
-// Method Definition Index: 52414
+// Method Definition Index: 52442
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22238,7 +21527,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m4
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
 	}
 }
-// Method Definition Index: 52428
+// Method Definition Index: 52456
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22264,7 +21553,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 52413
+// Method Definition Index: 52441
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SqrMagnitude_m5ED73273031577902F1BED4CA9C5A0E786A680D1_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) 
 {
 	{
@@ -22273,7 +21562,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SqrMagnitude_m5ED73
 		return L_0;
 	}
 }
-// Method Definition Index: 52405
+// Method Definition Index: 52433
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22282,7 +21571,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52406
+// Method Definition Index: 52434
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -22301,7 +21590,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A3
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 52393
+// Method Definition Index: 52421
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -22314,7 +21603,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 50965
+// Method Definition Index: 50973
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Bounds_Intersects_m91D6CE48052C56F8519243104C3575738B159531_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_bounds, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22400,7 +21689,7 @@ IL_0076:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 50954
+// Method Definition Index: 50962
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22426,7 +21715,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 50956
+// Method Definition Index: 50964
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22452,7 +21741,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 52430
+// Method Definition Index: 52458
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22475,7 +21764,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 52427
+// Method Definition Index: 52455
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22501,7 +21790,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 52532
+// Method Definition Index: 52562
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -22580,7 +21869,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CellStreamingScratchBuffe
 		return L_0;
 	}
 }
-// Method Definition Index: 52419
+// Method Definition Index: 52447
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22594,7 +21883,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52284
+// Method Definition Index: 52312
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, uint8_t ___0_r, uint8_t ___1_g, uint8_t ___2_b, uint8_t ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -22610,7 +21899,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color32__ctor_mC9C6B443F0C7C
 		return;
 	}
 }
-// Method Definition Index: 52253
+// Method Definition Index: 52281
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -22625,7 +21914,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 52636
+// Method Definition Index: 52667
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Addition_m471A0C9B30316933F8CE430F17A7F8806ECA3EB9_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_a, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_b, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -22656,7 +21945,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_16;
 	}
 }
-// Method Definition Index: 52637
+// Method Definition Index: 52668
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Subtraction_mD14864BB81AC08F643D2B82B41B3577012410ED9_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_a, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_b, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -22687,7 +21976,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_16;
 	}
 }
-// Method Definition Index: 52639
+// Method Definition Index: 52670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Multiply_m02FE150FD7366546FC19A36B6928512376BF64E8_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -22714,7 +22003,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_12;
 	}
 }
-// Method Definition Index: 52641
+// Method Definition Index: 52672
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Division_m9B1B8692D50C864CFA585BDF97FB6FBC18967D90_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -22741,7 +22030,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_12;
 	}
 }
-// Method Definition Index: 52642
+// Method Definition Index: 52673
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Equality_mCEA0E5F229F4AE8C55152F7A8F84345F24F52DC6_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_lhs, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -22777,7 +22066,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Equality_mCEA0E5F
 		return (bool)((((float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_16, L_16)), ((float)il2cpp_codegen_multiply(L_17, L_18)))), ((float)il2cpp_codegen_multiply(L_19, L_20)))), ((float)il2cpp_codegen_multiply(L_21, L_22))))) < ((float)(9.99999944E-11f)))? 1 : 0);
 	}
 }
-// Method Definition Index: 52625
+// Method Definition Index: 52656
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector4_GetHashCode_m53F6FCA56A0051C9D1AB41AA3EAA2C86CDAA8B92_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22796,7 +22085,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector4_GetHashCode_m53F6
 		return ((int32_t)(((int32_t)(((int32_t)(L_1^((int32_t)(L_3<<2))))^((int32_t)(L_5>>2))))^((int32_t)(L_7>>1))));
 	}
 }
-// Method Definition Index: 52634
+// Method Definition Index: 52665
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_get_zero_m3D61F5FA9483CD9C08977D9D8852FB448B4CE6D1_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22810,7 +22099,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_0;
 	}
 }
-// Method Definition Index: 52498
+// Method Definition Index: 52527
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -22864,7 +22153,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t6590FC1C3D6405E4972389536
 		return L_0;
 	}
 }
-// Method Definition Index: 52429
+// Method Definition Index: 52457
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22884,7 +22173,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 52497
+// Method Definition Index: 52526
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -22906,7 +22195,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 52513
+// Method Definition Index: 52542
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -22938,7 +22227,7 @@ IL_0018:
 		return (0.0f);
 	}
 }
-// Method Definition Index: 52510
+// Method Definition Index: 52539
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	{
@@ -22957,7 +22246,7 @@ IL_000e:
 		return (1.0f);
 	}
 }
-// Method Definition Index: 52431
+// Method Definition Index: 52459
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline (float ___0_d, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_a, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -22980,7 +22269,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 52554
+// Method Definition Index: 52585
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_UnaryNegation_mBA9FC53A2194EE3CC067A12D11879F695B34D6F9_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -22997,7 +22286,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 52555
+// Method Definition Index: 52586
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -23016,7 +22305,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_6;
 	}
 }
-// Method Definition Index: 52550
+// Method Definition Index: 52581
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -23037,7 +22326,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 52552
+// Method Definition Index: 52583
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -23058,7 +22347,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 52537
+// Method Definition Index: 52567
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23067,7 +22356,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 52619
+// Method Definition Index: 52650
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
 	{
@@ -23082,7 +22371,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector4__ctor_m96B2CD8B862B2
 		return;
 	}
 }
-// Method Definition Index: 52644
+// Method Definition Index: 52675
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -23103,7 +22392,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_6;
 	}
 }
-// Method Definition Index: 52362
+// Method Definition Index: 52390
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Matrix4x4_op_Multiply_m319DF5B7DD9C9499EB8A5682FA63B1AAF0EE87A4_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_lhs, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_vector, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -23182,7 +22471,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_64;
 	}
 }
-// Method Definition Index: 52432
+// Method Definition Index: 52460
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -23223,7 +22512,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LensFlareDataElementSRP_g
 		return L_0;
 	}
 }
-// Method Definition Index: 24480
+// Method Definition Index: 24482
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRPass_get_multipassId_m312BE1D2B8BA520E9A214F50E601EA6BED92E245_inline (XRPass_tFC4577E97B88E0EAAAB2EB387AB3A92E9EB9C6DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23232,7 +22521,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRPass_get_multipassId_m3
 		return L_0;
 	}
 }
-// Method Definition Index: 52273
+// Method Definition Index: 52301
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) 
 {
 	{
@@ -23242,7 +22531,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 52562
+// Method Definition Index: 52593
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23256,7 +22545,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 52560
+// Method Definition Index: 52591
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -23273,7 +22562,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 52561
+// Method Definition Index: 52592
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -23291,7 +22580,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_4;
 	}
 }
-// Method Definition Index: 52412
+// Method Definition Index: 52440
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23313,7 +22602,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		return ((float)L_6);
 	}
 }
-// Method Definition Index: 52551
+// Method Definition Index: 52582
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -23334,7 +22623,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 52545
+// Method Definition Index: 52575
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23354,7 +22643,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59
 		return ((float)L_4);
 	}
 }
-// Method Definition Index: 52514
+// Method Definition Index: 52543
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	{
@@ -23367,7 +22656,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0
 		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
 	}
 }
-// Method Definition Index: 52563
+// Method Definition Index: 52594
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23381,7 +22670,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 51015
+// Method Definition Index: 51023
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23390,7 +22679,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_x_mAB91AB71898A2076
 		return;
 	}
 }
-// Method Definition Index: 51017
+// Method Definition Index: 51025
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23399,7 +22688,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_y_mDE91F4B98A6E8623
 		return;
 	}
 }
-// Method Definition Index: 51027
+// Method Definition Index: 51035
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_width_m93B6217CF3EFF89F9B0C81F34D7345DE90B93E5A_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23408,7 +22697,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_width_m93B6217CF3EF
 		return;
 	}
 }
-// Method Definition Index: 51029
+// Method Definition Index: 51037
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_height_mD00038E6E06637137A5626CA8CD421924005BF03_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23426,7 +22715,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float LensFlareDataElementSRP_get
 		return L_0;
 	}
 }
-// Method Definition Index: 52261
+// Method Definition Index: 52289
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_op_Multiply_mD0296202733CB2D5342FB7C82B48AEDA63036758_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -23493,7 +22782,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LensFlareDataElementSRP_g
 		return L_0;
 	}
 }
-// Method Definition Index: 52271
+// Method Definition Index: 52299
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Color_op_Implicit_m9B3228DAFA8DC57A75DE00CBBF13ED4F1E7B01FF_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -23525,7 +22814,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float LensFlareDataElementSRP_get
 		return L_0;
 	}
 }
-// Method Definition Index: 52556
+// Method Definition Index: 52587
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_mC53581E703768BA2512A7C65283657C331994353_inline (float ___0_d, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_a, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -23544,7 +22833,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_6;
 	}
 }
-// Method Definition Index: 52262
+// Method Definition Index: 52290
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_op_Multiply_m379B20A820266ACF82A21425B9CAE8DCD773CFBB_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -23571,7 +22860,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_12;
 	}
 }
-// Method Definition Index: 52282
+// Method Definition Index: 52310
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
 	{
@@ -23581,7 +22870,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 52501
+// Method Definition Index: 52530
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Log_m116F062EEBF1C53EC8D18C9B1748E999EF9424EF_inline (float ___0_f, float ___1_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23599,7 +22888,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Log_m116F062EEBF1C53E
 		return ((float)L_2);
 	}
 }
-// Method Definition Index: 52508
+// Method Definition Index: 52537
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_FloorToInt_m2A39AE881CAEE6B6A4B3BFEF9CA1ED40625F5AB7_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23616,7 +22905,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_FloorToInt_m2A39AE8
 		return il2cpp_codegen_cast_double_to_int<int32_t>(L_1);
 	}
 }
-// Method Definition Index: 52495
+// Method Definition Index: 52524
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -23638,7 +22927,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 52553
+// Method Definition Index: 52584
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Division_m707994C12D356E65E453CEE8F767E652B60911BF_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -23693,7 +22982,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_tF2CA361C11DA75A3918
 		return L_0;
 	}
 }
-// Method Definition Index: 26245
+// Method Definition Index: 26244
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Widget_set_displayName_mDCBDC31DD3A041E03DFA4BEA8FCA2A428F4ED921_inline (Widget_tE8D6AF1D7525CC84E8F2C3B73162016736A6A2FF* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23704,7 +22993,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Widget_set_displayName_mDCBD
 		return;
 	}
 }
-// Method Definition Index: 26102
+// Method Definition Index: 26101
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Foldout_set_documentationUrl_m45C9DB6B7962CE987BA7728F261EC41D80621AC1_inline (Foldout_tB410CB76F06E3A386EA0943B8EE3A9071409A8A6* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23715,7 +23004,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Foldout_set_documentationUrl
 		return;
 	}
 }
-// Method Definition Index: 26087
+// Method Definition Index: 26086
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObservableList_1_tA2EE47FA1DF709EB5C98A99799E1701D66260C08* Container_get_children_mF5C23A0F324E22BEBEF2EA14CE8DA7BEA72D631B_inline (Container_t0F404B4F1A7EFE36CAD5C2A9EA0261991099D217* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23724,7 +23013,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObservableList_1_tA2EE47FA1DF709E
 		return L_0;
 	}
 }
-// Method Definition Index: 54172
+// Method Definition Index: 54234
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t9197976D9CD257810C9C417B3050A6C49D652F8D* RenderPipelineGraphicsSettingsCollection_get_settingsList_m3556650DEDCDCDD9929049D16180E805315EE32D_inline (RenderPipelineGraphicsSettingsCollection_t86FB863F5A364E13792215DCA551DC81D8905162* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23732,7 +23021,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t9197976D9CD257810C9C417B3
 		return L_0;
 	}
 }
-// Method Definition Index: 52570
+// Method Definition Index: 52601
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23740,7 +23029,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1
 		return L_0;
 	}
 }
-// Method Definition Index: 52572
+// Method Definition Index: 52603
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23748,7 +23037,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m4845416
 		return L_0;
 	}
 }
-// Method Definition Index: 52574
+// Method Definition Index: 52605
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -23759,7 +23048,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D131213
 		return;
 	}
 }
-// Method Definition Index: 52516
+// Method Definition Index: 52546
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23787,7 +23076,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD01
 		return (bool)((((float)L_2) < ((float)L_9))? 1 : 0);
 	}
 }
-// Method Definition Index: 52354
+// Method Definition Index: 52382
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Matrix4x4_set_Item_mE84FC43629907DD1872E3100BCFF4A8EB671B603_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_row, int32_t ___1_column, float ___2_value, const RuntimeMethod* method) 
 {
 	{
@@ -23806,7 +23095,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float BitConverter_Int32BitsToSin
 		return L_0;
 	}
 }
-// Method Definition Index: 52530
+// Method Definition Index: 52560
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_Item_m18BC65BB0512B16A1F9C8BE4B83A3E7BBAD7064D_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -23846,7 +23135,7 @@ IL_0017:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Vector2_get_Item_m18BC65BB0512B16A1F9C8BE4B83A3E7BBAD7064D_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 52353
+// Method Definition Index: 52381
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Matrix4x4_get_Item_mE4D45E661CAD3C54A02156B25F5D10585F250227_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_row, int32_t ___1_column, const RuntimeMethod* method) 
 {
 	{
@@ -23857,7 +23146,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Matrix4x4_get_Item_mE4D45E6
 		return L_2;
 	}
 }
-// Method Definition Index: 52363
+// Method Definition Index: 52391
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -23955,7 +23244,7 @@ IL_0113:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_21, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 52638
+// Method Definition Index: 52669
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_UnaryNegation_mE451F7AD9633EB555659025C54DE0A15AE436283_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_a, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -23978,7 +23267,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_8;
 	}
 }
-// Method Definition Index: 52645
+// Method Definition Index: 52676
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector4_op_Implicit_m0217ADDC8CADDB93ACBABB17A50207698DAB0071_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_v, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -23998,7 +23287,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 52372
+// Method Definition Index: 52400
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_Translate_mF3EDFC59C9E51DC0C0A483F6E44A4930D62E4091_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) 
 {
 	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_0;
@@ -24031,7 +23320,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		return L_6;
 	}
 }
-// Method Definition Index: 52361
+// Method Definition Index: 52389
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_lhs, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___1_rhs, const RuntimeMethod* method) 
 {
 	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_0;
@@ -24314,7 +23603,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		return L_256;
 	}
 }
-// Method Definition Index: 52345
+// Method Definition Index: 52373
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_transpose_mE85C7D21ED5CF86A8066073E6548E77162AA2C89_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24323,7 +23612,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		return L_0;
 	}
 }
-// Method Definition Index: 52364
+// Method Definition Index: 52392
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Matrix4x4_GetRow_m59C6981300C6F6927BEA17C5D095B2AD29629E9F_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -24475,7 +23764,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ComputeShader_tA7BDD0F6EE879D1494
 		return L_0;
 	}
 }
-// Method Definition Index: 11431
+// Method Definition Index: 11433
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Stack_1_get_Count_mD08AE71D49787D30DDD9D484BCD323D646744D2E_gshared_inline (Stack_1_tAD790A47551563636908E21E4F08C54C0C323EB5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24483,7 +23772,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Stack_1_get_Count_mD08AE7
 		return L_0;
 	}
 }
-// Method Definition Index: 11301
+// Method Definition Index: 11303
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24491,7 +23780,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 11312
+// Method Definition Index: 11314
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -24529,7 +23818,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11364
+// Method Definition Index: 11366
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24537,7 +23826,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 11320
+// Method Definition Index: 11322
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -24567,7 +23856,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11301
+// Method Definition Index: 11303
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24575,7 +23864,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592
 		return L_0;
 	}
 }
-// Method Definition Index: 11312
+// Method Definition Index: 11314
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) 
 {
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
@@ -24613,7 +23902,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11320
+// Method Definition Index: 11322
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mF6795DE5F49C1D0B91D6A0955F448B22970D67A9_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -24639,7 +23928,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Func_4_Invoke_m8C6C5DFC2ABE
 	typedef float (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, RuntimeObject*, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11208
+// Method Definition Index: 11210
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 Enumerator_get_Current_mE3475384B761E1C7971D3639BD09117FE8363422_gshared_inline (Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24647,7 +23936,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D250721629385
 		return L_0;
 	}
 }
-// Method Definition Index: 52403
+// Method Definition Index: 52431
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24694,7 +23983,7 @@ IL_0015:
 		return L_13;
 	}
 }
-// Method Definition Index: 52356
+// Method Definition Index: 52384
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Matrix4x4_set_Item_m47C4DDBFAE6578D6008AEF433777D4B2FACB62B0_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_index, float ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -24890,7 +24179,7 @@ IL_00cb:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix4x4_set_Item_m47C4DDBFAE6578D6008AEF433777D4B2FACB62B0_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 52355
+// Method Definition Index: 52383
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Matrix4x4_get_Item_m771C2EE3A3BFFBAC9F2AD07FFCAAF6146C1BE92A_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{

@@ -1,38 +1,90 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class TrackSpawner : MonoBehaviour
 {
-    [Header("Segment Prefabs")]
+    [System.Serializable]
+    public class SegmentEntry
+    {
+        public string label;
+        public GameObject prefab;
+        [Range(0f, 1f)] public float baseWeight = 0.5f;
+        public int minGap = 2;
+        public bool isSpecial = true;
+        [HideInInspector] public int segmentsSinceLast;
+    }
+
+    [Header("Segment Catalogue")]
+    public SegmentEntry[] segmentCatalogue;
+
+    [Tooltip("Fallback normal segment")]
     public GameObject normalSegmentPrefab;
     public GameObject pondSegmentPrefab;
 
-    [Header("Track Settings")]
+    [Header("Player")]
     public Transform player;
-    public int segmentsOnScreen = 6;
+
+    [Header("Track Settings")]
+    public int segmentsOnScreen = 7;
     public float segmentLength = 30f;
 
     [Header("Pond Mixing")]
-    [Range(0f, 1f)]
-    public float pondChance = 0.3f;
-    public int minRunLength = 2;
-    public int maxRunLength = 5;
+    [Range(0f, 1f)] public float pondChance = 0.25f;
+    public int minPondRun = 2;
+    public int maxPondRun = 4;
+
+    [Header("Height Recovery")]
+    public float recoveryPerSegment = 0.5f;
+
+    [Header("Start Settings")]
     public int safeSegmentsAtStart = 4;
 
-    private List<GameObject> segments = new List<GameObject>();
-    private float nextSpawnZ = 0f;
+    [Header("Transition Smoothing")]
+    [Tooltip("Extra Z overlap between segments to prevent gap flicker")]
+    public float segmentOverlap = 0.3f;
 
-    // mixing state
-    private bool currentlyInPond = false;
-    private int currentRunLength = 0;
-    private int currentRunTarget = 3;
-    private int safeSegmentsRemaining;
+    // object pool
+    private Dictionary<string, Queue<GameObject>> pool = new Dictionary<string, Queue<GameObject>>();
 
-   
+    // state
+    private List<GameObject> activeSegments = new List<GameObject>();
+    private float nextSpawnZ;
+    private float currentGroundY;
+    private int safeRemaining;
+    private bool inPondRun;
+    private int pondRunLeft;
+    private bool lastWasPond;
+    private GameObject lastSegment;
+
+    void Awake()
+    {
+        MatchCameraToGround();
+        PreloadPool(normalSegmentPrefab, 5);
+        if (pondSegmentPrefab != null) PreloadPool(pondSegmentPrefab, 4);
+        if (segmentCatalogue != null)
+            foreach (var e in segmentCatalogue)
+                if (e.prefab != null) PreloadPool(e.prefab, 2);
+    }
+
+    void MatchCameraToGround()
+    {
+        var cam = Camera.main;
+        if (cam == null) return;
+        cam.clearFlags = CameraClearFlags.SolidColor;
+        cam.backgroundColor = new Color(0.35f, 0.22f, 0.12f);
+    }
+
     void Start()
     {
-        safeSegmentsRemaining = safeSegmentsAtStart;
-        currentRunTarget = Random.Range(minRunLength, maxRunLength + 1);
+        safeRemaining = safeSegmentsAtStart;
+        currentGroundY = 0f;
+        nextSpawnZ = 0f;
+        if (segmentCatalogue != null)
+            foreach (var e in segmentCatalogue)
+                e.segmentsSinceLast = e.minGap;
+
+        StartCoroutine(DeactivateNextFrame());
 
         for (int i = 0; i < segmentsOnScreen; i++)
             SpawnSegment(i >= 2);
@@ -40,109 +92,182 @@ public class TrackSpawner : MonoBehaviour
 
     void Update()
     {
-        if (segments.Count == 0) return;
-        GameObject oldest = segments[0];
-        if (player.position.z - oldest.transform.position.z > segmentLength)
-            RecycleSegment();
+        if (activeSegments.Count == 0 || player == null) return;
+        while (activeSegments.Count > 0 &&
+               player.position.z - activeSegments[0].transform.position.z > segmentLength * 1.5f)
+        {
+            ReturnToPool(activeSegments[0]);
+            activeSegments.RemoveAt(0);
+            SpawnSegment(true);
+        }
     }
 
-    GameObject PickNextPrefab()
+    // ── Pool ──
+    void PreloadPool(GameObject prefab, int count)
     {
-        // force normal segments at the very start
-        if (safeSegmentsRemaining > 0)
+        string key = prefab.name;
+        if (!pool.ContainsKey(key)) pool[key] = new Queue<GameObject>();
+        for (int i = 0; i < count; i++)
         {
-            safeSegmentsRemaining--;
-            return normalSegmentPrefab;
+            var obj = Instantiate(prefab, transform);
+            obj.transform.position = new Vector3(0f, -500f, 0f);
+            pool[key].Enqueue(obj);
         }
-
-        currentRunLength++;
-
-        // time to switch?
-        if (currentRunLength >= currentRunTarget)
-        {
-            currentRunLength = 0;
-            currentRunTarget = Random.Range(minRunLength, maxRunLength + 1);
-
-            if (currentlyInPond)
-            {
-                // always return to normal after pond
-                currentlyInPond = false;
-            }
-            else
-            {
-                // roll for pond
-                currentlyInPond = (Random.value < pondChance);
-            }
-        }
-
-        return currentlyInPond ? pondSegmentPrefab : normalSegmentPrefab;
     }
 
-           private bool lastSegmentWasPond = false;
-
-        void SpawnSegment(bool withObstacles)
+    IEnumerator DeactivateNextFrame()
     {
-        GameObject prefab = PickNextPrefab();
-        bool thisIsPond = (prefab == pondSegmentPrefab);
-        bool typeChanged = (thisIsPond != lastSegmentWasPond);
+        yield return null;
+        foreach (var kv in pool)
+            foreach (var obj in kv.Value)
+                if (obj.transform.position.y < -100f)
+                    obj.SetActive(false);
+    }
 
-        GameObject seg = Instantiate(prefab,
-            new Vector3(0, 0, nextSpawnZ), Quaternion.identity, transform);
-        segments.Add(seg);
+    GameObject GetFromPool(GameObject prefab, Vector3 pos)
+    {
+        string key = prefab.name;
+        if (pool.ContainsKey(key) && pool[key].Count > 0)
+        {
+            var obj = pool[key].Dequeue();
+            obj.transform.position = pos;
+            obj.transform.rotation = Quaternion.identity;
+            obj.SetActive(true);
+            return obj;
+        }
+        return Instantiate(prefab, pos, Quaternion.identity, transform);
+    }
+
+    void ReturnToPool(GameObject obj)
+    {
+        string key = obj.name.Replace("(Clone)", "").Trim();
+        if (!pool.ContainsKey(key)) pool[key] = new Queue<GameObject>();
+        obj.GetComponent<SegmentObstacles>()?.ClearSpawned();
+        obj.GetComponent<CoinPattern>()?.ClearSpawned();
+        obj.SetActive(false);
+        pool[key].Enqueue(obj);
+    }
+
+    // ── Picking ──
+    GameObject PickPrefab()
+    {
+        if (safeRemaining > 0) { safeRemaining--; return normalSegmentPrefab; }
+
+        if (inPondRun)
+        {
+            pondRunLeft--;
+            if (pondRunLeft <= 0) inPondRun = false;
+            return pondSegmentPrefab;
+        }
+
+        if (segmentCatalogue != null)
+            foreach (var e in segmentCatalogue) e.segmentsSinceLast++;
+
+        float diff = DifficultyManager.Instance != null
+            ? DifficultyManager.Instance.DifficultyMultiplier : 1f;
+
+        var picked = PickWeightedSpecial(diff);
+        if (picked != null) { picked.segmentsSinceLast = 0; return picked.prefab; }
+
+        if (Random.value < pondChance)
+        {
+            inPondRun = true;
+            pondRunLeft = Random.Range(minPondRun, maxPondRun + 1) - 1;
+            return pondSegmentPrefab;
+        }
+
+        return normalSegmentPrefab;
+    }
+
+    SegmentEntry PickWeightedSpecial(float mult)
+    {
+        if (segmentCatalogue == null || segmentCatalogue.Length == 0) return null;
+
+        float total = 0f;
+        for (int i = 0; i < segmentCatalogue.Length; i++)
+        {
+            var e = segmentCatalogue[i];
+            if (e.prefab == null) continue;
+            if (e.isSpecial && e.segmentsSinceLast < e.minGap) continue;
+            total += e.baseWeight * mult;
+        }
+        if (total <= 0f) return null;
+        if (Random.value > Mathf.Clamp01(total)) return null;
+
+        float roll = Random.value * total;
+        float cum = 0f;
+        for (int i = 0; i < segmentCatalogue.Length; i++)
+        {
+            var e = segmentCatalogue[i];
+            if (e.prefab == null) continue;
+            if (e.isSpecial && e.segmentsSinceLast < e.minGap) continue;
+            cum += e.baseWeight * mult;
+            if (roll <= cum) return e;
+        }
+        return null;
+    }
+
+    // ── Spawn ──
+    void SpawnSegment(bool withObstacles)
+    {
+        var prefab = PickPrefab();
+        bool isPond = (prefab == pondSegmentPrefab);
+        bool typeChanged = (isPond != lastWasPond);
+
+        var seg = GetFromPool(prefab, new Vector3(0, currentGroundY, nextSpawnZ - segmentOverlap));
+        activeSegments.Add(seg);
         nextSpawnZ += segmentLength;
 
-        // start wall: show when entering a new type
-        // end wall: show when leaving pond (on the last pond segment)
-        // We show end wall on previous pond when this is now normal
-        bool showStartWall = typeChanged;
-        bool showEndWall = false;   // handled on recycle
+        ApplyHeight(seg);
+        seg.GetComponent<SegmentTransition>()?.SetTransition(typeChanged);
 
-        seg.GetComponent<SegmentTransition>()
-            ?.SetTransition(showStartWall, showEndWall);
+        if (typeChanged && lastSegment != null)
+        {
+            var prev = lastSegment.GetComponent<SegmentTransition>();
+            if (prev != null)
+                prev.SetTransition(prev.startWall != null && prev.startWall.activeSelf, true);
+        }
 
-        if (withObstacles)
-            seg.GetComponent<SegmentObstacles>()?.Populate();
+        if (withObstacles) seg.GetComponent<SegmentObstacles>()?.Populate();
         seg.GetComponent<SegmentScenery>()?.Randomize();
-        seg.GetComponent<SegmentFog>()?.ApplyFog();
+        EnsureGroundFog(seg);
+        seg.GetComponent<CoinPattern>()?.SpawnPattern();
+        seg.GetComponent<SegmentSlowZone>()?.ResetZone();
+        seg.GetComponent<SegmentDarkness>()?.ApplyEffect();
 
-        lastSegmentWasPond = thisIsPond;
+        lastWasPond = isPond;
+        lastSegment = seg;
     }
 
-    void RecycleSegment()
+    void EnsureGroundFog(GameObject seg)
     {
-        GameObject seg = segments[0];
-        segments.RemoveAt(0);
-
-        GameObject prefab = PickNextPrefab();
-        bool thisIsPond = (prefab == pondSegmentPrefab);
-        bool typeChanged = (thisIsPond != lastSegmentWasPond);
-
-        if (seg.name.Replace("(Clone)", "").Trim() !=
-            prefab.name.Replace("(Clone)", "").Trim())
+        if (seg.GetComponent<GroundFog>() == null)
         {
-            // show end wall on the outgoing segment before destroying
-            seg.GetComponent<SegmentTransition>()
-                ?.SetTransition(
-                    seg.GetComponent<SegmentTransition>()?.startWall?.activeSelf ?? false,
-                    true);
+            var gf = seg.AddComponent<GroundFog>();
+            gf.segmentLength = segmentLength;
+        }
+    }
 
-            Destroy(seg);
-            seg = Instantiate(prefab,
-                new Vector3(0, 0, nextSpawnZ), Quaternion.identity, transform);
+    void ApplyHeight(GameObject seg)
+    {
+        var h = seg.GetComponent<SegmentHeight>();
+        if (h != null)
+        {
+            currentGroundY += h.heightChange;
         }
         else
         {
-            seg.transform.position = new Vector3(0, 0, nextSpawnZ);
+            if (currentGroundY < -0.01f)
+            {
+                float gain = Mathf.Min(recoveryPerSegment, -currentGroundY);
+                seg.GetComponent<SegmentTilt>()?.ApplyTilt(gain, segmentLength);
+                currentGroundY += gain;
+                if (currentGroundY > -0.01f) currentGroundY = 0f;
+            }
+            else
+            {
+                seg.transform.eulerAngles = Vector3.zero;
+            }
         }
-
-        nextSpawnZ += segmentLength;
-        segments.Add(seg);
-
-        seg.GetComponent<SegmentTransition>()?.SetTransition(typeChanged);
-        seg.GetComponent<SegmentObstacles>()?.Populate();
-        seg.GetComponent<SegmentScenery>()?.Randomize();
-        seg.GetComponent<SegmentFog>()?.ApplyFog();
-
-        lastSegmentWasPond = thisIsPond;
     }
 }
