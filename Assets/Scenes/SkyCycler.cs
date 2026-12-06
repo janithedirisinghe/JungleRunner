@@ -44,6 +44,8 @@ public class SkyCycler : MonoBehaviour
 
     public static float SideFogAmount { get; private set; } = 1f;
     public static Color SideShade { get; private set; } = Color.black;
+    /// <summary>0..1 position in the day cycle. 0 = Day, 0.25 = Sunset, 0.5 = Night, 0.75 = Dawn.</summary>
+    public static float CyclePosition { get; private set; }
     /// <summary>Time-of-day colour for visible mist (distance fog itself uses SideShade).</summary>
     public static Color MistColor { get; private set; } = Color.grey;
 
@@ -85,7 +87,8 @@ public class SkyCycler : MonoBehaviour
     void Apply(float z)
     {
         // ── time of day ──
-        float t = Mathf.Repeat(z, cycleDistance) / cycleDistance * phases.Length;
+        CyclePosition = Mathf.Repeat(z, cycleDistance) / cycleDistance;
+        float t = CyclePosition * phases.Length;
         int i = Mathf.FloorToInt(t) % phases.Length;
         Phase a = phases[i], b = phases[(i + 1) % phases.Length];
         float f = Mathf.InverseLerp(holdFraction, 1f, t - Mathf.Floor(t));

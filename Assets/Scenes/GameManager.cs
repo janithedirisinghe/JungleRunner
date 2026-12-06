@@ -51,6 +51,7 @@ public class GameManager : MonoBehaviour
         Ensure<FloatingTextManager>();
         Ensure<WeatherManager>();
         Ensure<SkyCycler>();
+        Ensure<CelestialBodies>();
         Ensure<TutorialManager>();
         Ensure<AmbienceManager>();
     }
